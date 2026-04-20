@@ -1,0 +1,16 @@
+# Raw dataset (too large for git)
+dataset/fra.txt
+
+# Cleaned data (can be regenerated)
+dataset/clean_french_data.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model checkpoints (if saved)
+*.pt
+*.pth
